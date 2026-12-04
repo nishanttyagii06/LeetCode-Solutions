@@ -19,6 +19,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -60,6 +61,7 @@ My LeetCode problem solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -67,6 +69,7 @@ My LeetCode problem solutions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Binary Search
 |  |
@@ -104,4 +107,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
