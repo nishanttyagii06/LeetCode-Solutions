@@ -23,6 +23,7 @@ My LeetCode problem solutions
 | [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -72,6 +73,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Binary Search
 |  |
@@ -117,4 +119,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
