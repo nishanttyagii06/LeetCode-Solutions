@@ -8,6 +8,7 @@ My LeetCode problem solutions
 | ------- |
 | [0001-two-sum](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Hash Table
@@ -16,6 +17,7 @@ My LeetCode problem solutions
 | [0001-two-sum](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [2295-replace-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
@@ -39,6 +41,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Tree
 |  |
 | ------- |
