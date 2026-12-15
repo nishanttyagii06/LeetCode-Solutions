@@ -8,6 +8,7 @@ My LeetCode problem solutions
 | ------- |
 | [0001-two-sum](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -57,6 +58,7 @@ My LeetCode problem solutions
 | [0100-same-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
@@ -64,6 +66,7 @@ My LeetCode problem solutions
 | [0100-same-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -142,4 +145,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
