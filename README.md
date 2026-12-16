@@ -13,6 +13,7 @@ My LeetCode problem solutions
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -86,6 +87,7 @@ My LeetCode problem solutions
 | [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
