@@ -8,6 +8,7 @@ My LeetCode problem solutions
 | ------- |
 | [0001-two-sum](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -100,6 +101,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String Matching
 |  |
@@ -156,4 +158,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
