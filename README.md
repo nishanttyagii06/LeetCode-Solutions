@@ -56,12 +56,14 @@ My LeetCode problem solutions
 | ------- |
 | [0100-same-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -70,6 +72,7 @@ My LeetCode problem solutions
 | ------- |
 | [0100-same-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
@@ -77,6 +80,7 @@ My LeetCode problem solutions
 | ------- |
 | [0100-same-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Two Pointers
 |  |
 | ------- |
