@@ -7,6 +7,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -100,6 +101,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -153,6 +155,7 @@ My LeetCode problem solutions
 | ------- |
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+| [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -164,6 +167,7 @@ My LeetCode problem solutions
 ## Recursion
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -186,4 +190,16 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
