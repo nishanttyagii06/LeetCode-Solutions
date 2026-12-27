@@ -44,6 +44,7 @@ My LeetCode problem solutions
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -54,6 +55,7 @@ My LeetCode problem solutions
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -149,6 +151,7 @@ My LeetCode problem solutions
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
