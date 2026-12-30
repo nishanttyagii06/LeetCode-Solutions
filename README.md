@@ -11,6 +11,7 @@ My LeetCode problem solutions
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -25,6 +26,7 @@ My LeetCode problem solutions
 | [0001-two-sum](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -40,6 +42,7 @@ My LeetCode problem solutions
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -193,6 +196,7 @@ My LeetCode problem solutions
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 ## Minimax
 |  |
