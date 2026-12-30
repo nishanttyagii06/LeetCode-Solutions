@@ -40,6 +40,7 @@ My LeetCode problem solutions
 | [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [0022-generate-parentheses](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -105,6 +106,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
@@ -218,4 +220,12 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
