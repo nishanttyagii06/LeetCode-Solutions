@@ -7,6 +7,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0016-3sum-closest](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -98,6 +99,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0016-3sum-closest](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -120,6 +122,7 @@ My LeetCode problem solutions
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
