@@ -166,6 +166,7 @@ My LeetCode problem solutions
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
