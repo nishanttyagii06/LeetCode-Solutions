@@ -148,6 +148,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/nishanttyagii06/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
